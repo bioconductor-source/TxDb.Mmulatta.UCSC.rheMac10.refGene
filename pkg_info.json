@@ -1,0 +1,8 @@
+{
+  "filename": "TxDb.Mmulatta.UCSC.rheMac10.refGene_3.14.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "TxDb.Mmulatta.UCSC.rheMac10.refGene",
+  "source_ver": "src/contrib/TxDb.Mmulatta.UCSC.rheMac10.refGene_3.14.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/TxDb.Mmulatta.UCSC.rheMac10.refGene_3.14.0.tar.gz",
+  "version": "3.14.0"
+}
